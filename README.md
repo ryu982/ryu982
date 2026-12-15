@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://cheong.in"><img src="./assets/cheong-in.svg" width="100%" alt="공인노무사 · 노무법인 청인 (Labor law firm Cheong-In)"></a>
+  <a href="https://cheong.in"><img src="./assets/cheong-in.svg?v=2" width="100%" alt="공인노무사 · 노무법인 청인 (Labor law firm Cheong-In)"></a>
 </p>
 
 <p align="center">노동사건과 산업재해를 다루는 <strong>류노무사</strong>입니다.<br>현장에서 쓰는 안전기록 앱과 업무 도구를 만듭니다.</p>
 
 <p align="center">
-  <a href="https://cheong.in"><img src="./assets/website.svg" alt="Website · cheong.in" width="144"></a>
-  <a href="https://www.threads.com/@cheong.in"><img src="./assets/threads.svg" alt="Threads · @cheong.in" width="144"></a>
-  <a href="https://www.instagram.com/cheong.in/"><img src="./assets/instagram.svg" alt="Instagram · @cheong.in" width="144"></a>
-  <a href="https://www.youtube.com/@ryu-nomusa"><img src="./assets/youtube.svg" alt="YouTube · @ryu-nomusa" width="144"></a>
+  <a href="https://cheong.in"><img src="./assets/website.svg?v=2" alt="Website · cheong.in" width="144"></a>
+  <a href="https://www.threads.com/@cheong.in"><img src="./assets/threads.svg?v=2" alt="Threads · @cheong.in" width="144"></a>
+  <a href="https://www.instagram.com/cheong.in/"><img src="./assets/instagram.svg?v=2" alt="Instagram · @cheong.in" width="144"></a>
+  <a href="https://www.youtube.com/@ryu-nomusa"><img src="./assets/youtube.svg?v=2" alt="YouTube · @ryu-nomusa" width="144"></a>
 </p>
 
 ## 공개 프로젝트
