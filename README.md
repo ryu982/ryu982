@@ -2,7 +2,7 @@
   <a href="https://cheong.in"><img src="./assets/cheong-in/cheong-in-skyline.svg" width="100%" alt="공인노무사 · 노무법인 청인 (Labor law firm Cheong-In)"></a>
 </p>
 
-<p align="center">노동 및 노사관계와 산업안전 및 산업재해보상 전문가<strong>류노무사</strong>입니다.<br>현장에서 쓰는 업무 도구와 앱을 만듭니다.</p>
+<p align="center">노동 및 노사관계와 산업안전 및 산업재해보상 전문가 <strong>류노무사</strong>입니다.<br>현장에서 쓰는 업무 도구와 앱을 만듭니다.</p>
 
 <p align="center">
   <a href="https://cheong.in"><img src="./assets/cheong-in/website.svg" alt="Website · cheong.in" width="144"></a>
