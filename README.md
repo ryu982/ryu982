@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://cheong.in"><img src="./assets/cheong-in/cheong-in.svg" width="100%" alt="공인노무사 · 노무법인 청인 (Labor law firm Cheong-In)"></a>
+  <a href="https://cheong.in"><img src="./assets/cheong-in/cheong-in-skyline.svg" width="100%" alt="공인노무사 · 노무법인 청인 (Labor law firm Cheong-In)"></a>
 </p>
 
 <p align="center">노동사건과 산업재해를 다루는 <strong>류노무사</strong>입니다.<br>현장에서 쓰는 안전기록 앱과 업무 도구를 만듭니다.</p>
