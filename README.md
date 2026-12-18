@@ -16,6 +16,7 @@
 | 프로젝트 | 주요 기능 |
 | :--- | :--- |
 | **[TBM 안전기록](https://github.com/ryu982/open-tbm)** | 작업 전 안전점검회의(TBM)에서 확인한 위험요인과 현장 사진을 일지에 담고, 개선조치 담당자와 기한을 추적합니다. |
+| **[SearchWin](https://github.com/ryu982/searchwin)** | Windows PC와 Google Drive·NAVER WORKS Drive 등 가상 드라이브에서 파일과 폴더를 이름이나 경로로 한 번에 찾습니다. |
 | **[카카오톡 멀티 실행](https://github.com/ryu982/kakaotalk-multi)** | Windows PC 한 대에서 카카오톡을 여러 창으로 실행해 계정별로 로그인할 수 있는 비공식 도구입니다. |
 | **[영상 저장](https://github.com/ryu982/youtube-downloader-chrome)** | YouTube·Threads·X의 공개 영상을 플랫폼별 폴더에 저장하는 Chrome 확장 프로그램입니다. |
 
