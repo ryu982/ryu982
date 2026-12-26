@@ -20,6 +20,19 @@
 | **[SuperPDF](https://github.com/ryu982/superpdf)** | Windows에서 PDF·이미지·한글(HWP/HWPX)·Word(DOCX)를 끌어다 바로 변환·병합하고, 증거번호·도장 날인과 로컬 개인정보 영구 가림까지 처리하는 초경량 PDF 편집기·퀵 뷰어입니다. |
 | **[카카오톡&nbsp;멀티](https://github.com/ryu982/kakaotalk-multi)** | Windows PC 한 대에서 카카오톡을 여러 창으로 실행해 계정별로 로그인할 수 있는 비공식 도구입니다. |
 | **[영상 저장](https://github.com/ryu982/youtube-downloader-chrome)** | YouTube·Threads·X의 공개 영상을 플랫폼별 폴더에 저장하는 Chrome 확장 프로그램입니다. |
+| **[Aside&nbsp;바로가기](https://github.com/ryu982/aside-main-custom)** | Aside에서 새 탭을 열면 자주 가는 사이트를 7×2 팝업으로 보여줍니다. 최대 14개까지 등록하고 끌어서 순서를 바꿀 수 있습니다. |
+
+<details>
+<summary><strong>Aside 바로가기 화면 보기</strong></summary>
+
+<p align="center">
+  <a href="https://github.com/ryu982/aside-main-custom"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ryu982/aside-main-custom/main/docs/dark.jpg">
+    <img src="https://raw.githubusercontent.com/ryu982/aside-main-custom/main/docs/light.jpg" width="728" alt="Aside 바로가기 7×2 팝업 예시">
+  </picture></a>
+</p>
+
+</details>
 
 <details>
 <summary><strong>포크한 공개 저장소 12개 보기</strong></summary>
