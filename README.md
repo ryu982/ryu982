@@ -18,6 +18,7 @@
 | **[TBM&nbsp;안전기록](https://github.com/ryu982/open-tbm)** | 작업 전 안전점검회의(TBM)에서 확인한 위험요인과 현장 사진을 일지에 담고, 개선조치 담당자와 기한을 추적합니다. |
 | **[SuperFind](https://github.com/ryu982/superfind)** | Windows PC와 Google Drive·NAVER WORKS Drive 등 가상 드라이브에서 파일과 폴더를 이름이나 경로로 한 번에 찾습니다. |
 | **[SuperPDF](https://github.com/ryu982/superpdf)** | Windows에서 PDF·이미지·한글(HWP/HWPX)·Word(DOCX)를 끌어다 바로 변환·병합하고, 증거번호·도장 날인과 로컬 개인정보 영구 가림까지 처리하는 초경량 PDF 편집기·퀵 뷰어입니다. |
+| **[SuperDefense](https://github.com/ryu982/superdefense)** | Windows PC와 서버를 24시간 감시해 외부 침입 시도를 실시간 지도에서 추적·차단하고, 방화벽·공유기(NAT)·보안그룹 조건을 따져 실제 위험한 개방 포트만 골라 잠그는 C++20 침입탐지·통합관제 도구입니다. |
 | **[카카오톡&nbsp;멀티](https://github.com/ryu982/kakaotalk-multi)** | Windows PC 한 대에서 카카오톡을 여러 창으로 실행해 계정별로 로그인할 수 있는 비공식 도구입니다. |
 | **[영상 저장](https://github.com/ryu982/youtube-downloader-chrome)** | YouTube·Threads·X의 공개 영상을 플랫폼별 폴더에 저장하는 Chrome 확장 프로그램입니다. |
 | **[Aside&nbsp;바로가기](https://github.com/ryu982/aside-main-custom)** | Aside에서 새 탭을 열면 자주 가는 사이트를 7×2 팝업으로 보여줍니다. 최대 14개까지 등록하고 끌어서 순서를 바꿀 수 있습니다. |
